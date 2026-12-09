@@ -1,0 +1,164 @@
+[
+  {
+    "id": "mb_001",
+    "title": "Kind of Blue",
+    "artist": "Miles Davis",
+    "coverUrl": "https://picsum.photos/seed/kind-of-blue/300/300",
+    "rating": 5,
+    "review": "Timeless, calm, and effortlessly cool.",
+    "dateAdded": "2026-01-08"
+  },
+  {
+    "id": "mb_002",
+    "title": "Rumours",
+    "artist": "Fleetwood Mac",
+    "coverUrl": "https://picsum.photos/seed/rumours/300/300",
+    "rating": 5,
+    "review": "Every song feels iconic.",
+    "dateAdded": "2026-01-15"
+  },
+  {
+    "id": "mb_003",
+    "title": "The Dark Side of the Moon",
+    "artist": "Pink Floyd",
+    "coverUrl": "https://picsum.photos/seed/dark-side/300/300",
+    "rating": 5,
+    "review": "An immersive headphone album.",
+    "dateAdded": "2026-02-02"
+  },
+  {
+    "id": "mb_004",
+    "title": "Blue",
+    "artist": "Joni Mitchell",
+    "coverUrl": "https://picsum.photos/seed/blue-joni/300/300",
+    "rating": 4,
+    "review": "Beautifully raw and deeply personal.",
+    "dateAdded": "2026-02-14"
+  },
+  {
+    "id": "mb_005",
+    "title": "Abbey Road",
+    "artist": "The Beatles",
+    "coverUrl": "https://picsum.photos/seed/abbey-road/300/300",
+    "rating": 5,
+    "review": "Fantastic songwriting from start to finish.",
+    "dateAdded": "2026-02-21"
+  },
+  {
+    "id": "mb_006",
+    "title": "Nevermind",
+    "artist": "Nirvana",
+    "coverUrl": "https://picsum.photos/seed/nevermind/300/300",
+    "rating": 4,
+    "review": "Loud, messy, emotional, and unforgettable.",
+    "dateAdded": "2026-03-03"
+  },
+  {
+    "id": "mb_007",
+    "title": "What's Going On",
+    "artist": "Marvin Gaye",
+    "coverUrl": "https://picsum.photos/seed/whats-going-on/300/300",
+    "rating": 5,
+    "review": "A perfect blend of soul and social commentary.",
+    "dateAdded": "2026-03-11"
+  },
+  {
+    "id": "mb_008",
+    "title": "A Night at the Opera",
+    "artist": "Queen",
+    "coverUrl": "https://picsum.photos/seed/queen-opera/300/300",
+    "rating": 4,
+    "review": "Bold, theatrical, and full of surprises.",
+    "dateAdded": "2026-03-19"
+  },
+  {
+    "id": "mb_009",
+    "title": "The Rise and Fall of Ziggy Stardust",
+    "artist": "David Bowie",
+    "coverUrl": "https://picsum.photos/seed/ziggy-stardust/300/300",
+    "rating": 5,
+    "review": "A brilliant concept with unforgettable characters.",
+    "dateAdded": "2026-04-01"
+  },
+  {
+    "id": "mb_010",
+    "title": "Back to Black",
+    "artist": "Amy Winehouse",
+    "coverUrl": "https://picsum.photos/seed/back-to-black/300/300",
+    "rating": 5,
+    "review": "Powerful vocals and heartbreak in every track.",
+    "dateAdded": "2026-04-12"
+  },
+  {
+    "id": "mb_011",
+    "title": "Currents",
+    "artist": "Tame Impala",
+    "coverUrl": "https://picsum.photos/seed/currents/300/300",
+    "rating": 4,
+    "review": "Dreamy production with grooves that keep evolving.",
+    "dateAdded": "2026-04-20"
+  },
+  {
+    "id": "mb_012",
+    "title": "Random Access Memories",
+    "artist": "Daft Punk",
+    "coverUrl": "https://picsum.photos/seed/random-access/300/300",
+    "rating": 5,
+    "review": "Polished, joyful, and made for late-night drives.",
+    "dateAdded": "2026-05-06"
+  },
+  {
+    "id": "mb_013",
+    "title": "To Pimp a Butterfly",
+    "artist": "Kendrick Lamar",
+    "coverUrl": "https://picsum.photos/seed/pimp-butterfly/300/300",
+    "rating": 5,
+    "review": "Dense, ambitious, and rewarding on every listen.",
+    "dateAdded": "2026-05-18"
+  },
+  {
+    "id": "mb_014",
+    "title": "Discovery",
+    "artist": "Daft Punk",
+    "coverUrl": "https://picsum.photos/seed/discovery/300/300",
+    "rating": 5,
+    "review": "Pure electronic pop nostalgia.",
+    "dateAdded": "2026-06-02"
+  },
+  {
+    "id": "mb_015",
+    "title": "The Miseducation of Lauryn Hill",
+    "artist": "Lauryn Hill",
+    "coverUrl": "https://picsum.photos/seed/lauryn-hill/300/300",
+    "rating": 5,
+    "review": "Warm, honest, and genre-defying.",
+    "dateAdded": "2026-06-11"
+  },
+  {
+    "id": "mb_016",
+    "title": "Hounds of Love",
+    "artist": "Kate Bush",
+    "coverUrl": "https://picsum.photos/seed/hounds-love/300/300",
+    "rating": 4,
+    "review": "Creative arrangements and a striking second half.",
+    "dateAdded": "2026-07-04"
+  },
+  {
+    "id": "mb_017",
+    "title": "In Rainbows",
+    "artist": "Radiohead",
+    "coverUrl": "https://picsum.photos/seed/in-rainbows/300/300",
+    "rating": 5,
+    "review": "Beautifully balanced and endlessly replayable.",
+    "dateAdded": "2026-08-09"
+  },
+  {
+    "id": "mb_018",
+    "title": "Voodoo",
+    "artist": "D'Angelo",
+    "coverUrl": "https://picsum.photos/seed/dangelo-voodoo/300/300",
+    "rating": 4,
+    "review": "Incredibly smooth grooves and live instrument warmth.",
+    "dateAdded": "2026-09-17"
+  }
+]
