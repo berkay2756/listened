@@ -38,6 +38,8 @@ Listened lets you add albums, assign star ratings, write reviews, edit or delete
 
 ## Getting Started
 
+Listened can be also reached at: https://listened-lze8.netlify.app/
+
 ### Prerequisites
 
 * Node.js and npm installed
