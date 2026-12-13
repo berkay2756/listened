@@ -1,16 +1,82 @@
-# React + Vite
+# Listened
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A personal journal for the albums you listen to.
 
-Currently, two official plugins are available:
+Listened lets you add albums, assign star ratings, write reviews, edit or delete entries, and maintain your collection entirely in your browser.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+* Add albums with a title, artist, cover image, 1–5 star rating, and review
+* Edit or delete existing entries
+* Generate placeholder cover images automatically using Picsum
+* Switch between light and dark themes
+* Persist albums and theme preferences in browser local storage
+* Responsive layout for desktop and mobile
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Screenshots
 
-## Expanding the ESLint configuration
+### Home
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+![Listened home page](./listened_screenshot_1.png)
+
+### Album form
+
+![Album entry form](./listened_screenshot_2.png)
+
+### Listening collection
+
+![Album collection](./listened_screenshot_3.png)
+
+## Tech Stack
+
+* React 19
+* Vite
+* JavaScript
+* CSS
+* ESLint
+* Browser Local Storage
+
+## Getting Started
+
+### Prerequisites
+
+* Node.js and npm installed
+
+### Installation
+
+Install dependencies:
+
+```bash
+npm install
+
+```
+
+### Usage
+
+Start the development server and open the local URL printed by Vite:
+
+```bash
+npm run dev
+
+```
+
+Build the app for production (output is written to `dist/`):
+
+```bash
+npm run build
+
+```
+
+Preview the production build locally:
+
+```bash
+npm run preview
+
+```
+
+Run ESLint to check code quality:
+
+```bash
+npm run lint
+
+```
